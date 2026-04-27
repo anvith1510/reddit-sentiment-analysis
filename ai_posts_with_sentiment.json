@@ -1,0 +1,27 @@
+[
+  {
+    "post_title": "AI is transforming industries",
+    "post_content": "Artificial intelligence is changing business and automation.",
+    "sentiment": "negative"
+  },
+  {
+    "post_title": "AI replacing jobs?",
+    "post_content": "There are concerns about job loss due to automation.",
+    "sentiment": "negative"
+  },
+  {
+    "post_title": "AI tools are powerful",
+    "post_content": "AI tools are helping developers build faster.",
+    "sentiment": "neutral"
+  },
+  {
+    "post_title": "Negative impact of AI",
+    "post_content": "Some believe AI could be dangerous if misused.",
+    "sentiment": "negative"
+  },
+  {
+    "post_title": "AI is exciting",
+    "post_content": "The future of AI looks very promising and innovative.",
+    "sentiment": "positive"
+  }
+]
