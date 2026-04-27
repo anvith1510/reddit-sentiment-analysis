@@ -1,3 +1,26 @@
-Due to API restrictions, this project supports offline datasets. A sample dataset is included for reproducibility.
+# Reddit Sentiment Analysis
 
-The code and the logic is perfectly right, so you can use it if you want, since my IP was blocked my reddit due to some issues I can not use them but you can use this code with your keys.
+This project analyzes sentiment of Reddit posts related to Artificial Intelligence.
+
+## Features
+- Fetches Reddit posts (offline supported)
+- Performs sentiment analysis using TextBlob
+- Outputs results in JSON format
+
+## Files
+- fetch_reddit.py – fetches posts
+- aireddit.py – API-based version (PRAW)
+- sentiment_analysis.py – sentiment logic
+- ai_posts.json – input data
+- ai_posts_with_sentiment.json – output data
+
+## How to Run
+
+pip install requests textblob  
+python -m textblob.download_corpora  
+
+python fetch_reddit.py  
+python sentiment_analysis.py  
+
+## Note
+Due to API restrictions, offline data is used for consistent execution.
