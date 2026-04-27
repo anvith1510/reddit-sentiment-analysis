@@ -24,3 +24,5 @@ python sentiment_analysis.py
 
 ## Note
 Due to API restrictions, offline data is used for consistent execution.
+## Output
+The script prints sentiment distribution and visualizes it using a bar chart.
