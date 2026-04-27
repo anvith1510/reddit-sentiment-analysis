@@ -48,3 +48,14 @@ def analyze(file_path="ai_posts.json"):
 
 if __name__ == "__main__":
     analyze()
+
+import matplotlib.pyplot as plt
+
+labels = ['Positive', 'Negative', 'Neutral']
+values = [positive, negative, neutral]
+
+plt.bar(labels, values)
+plt.title("Sentiment Distribution")
+plt.xlabel("Sentiment")
+plt.ylabel("Count")
+plt.show()
